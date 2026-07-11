@@ -1,0 +1,1 @@
+Attendance Management System using Face Recognition built with Python, OpenCV, Tkinter, and MySQL. Automatically detects faces, marks attendance, stores records securely, and provides an intuitive desktop interface for efficient attendance tracking.
